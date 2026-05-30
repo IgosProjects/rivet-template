@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@igosprojects/rivet':
+        specifier: ^1.0.2
+        version: 1.0.2
+
+packages:
+
+  '@igosprojects/rivet@1.0.2':
+    resolution: {integrity: sha512-a6b9UsLxNstaAPjr4NNxYhEoy+IqSfT5oRNHsmacYyLKgmNSsTojFyLJbm3+Jtk9yvaZTkMuorYWKxOsoVf1pQ==}
+
+snapshots:
+
+  '@igosprojects/rivet@1.0.2': {}
